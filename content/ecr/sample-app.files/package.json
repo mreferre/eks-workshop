@@ -1,0 +1,16 @@
+{
+  "name": "ecr-demo-app",
+  "version": "1.0.0",
+  "description": "Demo app for ECR workshop",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
