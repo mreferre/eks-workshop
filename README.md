@@ -1,60 +1,59 @@
-master branch: ![Build Status](https://codebuild.us-east-1.amazonaws.com/badges?uuid=eyJlbmNyeXB0ZWREYXRhIjoiUmYrQzlvK2JVYWloK3N5NFh5WUZNS1duYUtVeFN2eWJLNk9VdU9NdzdDdGtobldPcHBKYjdVQ0YxV0NQLzRZeXhWbkJVTkc2Ymd2TEpJblNYb1BraXFNPSIsIml2UGFyYW1ldGVyU3BlYyI6IjRObVVDcVUyb3JJUEFYQTciLCJtYXRlcmlhbFNldFNlcmlhbCI6MX0%3D&branch=master)
+DevwI' raS master: ![chenmoH Dotlh](https://codebuild.us-east-1.amazonaws.com/badges?uuid=eyJlbmNyeXB0ZWREYXRhIjoiUmYrQzlvK2JVYWloK3N5NFh5WUZNS1duYUtVeFN2eWJLNk9VdU9NdzdDdGtobldPcHBKYjdVQ0YxV0NQLzRZeXhWbkJVTkc2Ymd2TEpJblNYb1BraXFNPSIsIml2UGFyYW1ldGVyU3BlYyI6IjRObVVDcVUyb3JJUEFYQTciLCJtYXRlcmlhbFNldFNlcmlhbCI6MX0%3D&branch=master)
 
-jenkinsworld branch: ![Build Status](https://codebuild.us-east-1.amazonaws.com/badges?uuid=eyJlbmNyeXB0ZWREYXRhIjoiUmYrQzlvK2JVYWloK3N5NFh5WUZNS1duYUtVeFN2eWJLNk9VdU9NdzdDdGtobldPcHBKYjdVQ0YxV0NQLzRZeXhWbkJVTkc2Ymd2TEpJblNYb1BraXFNPSIsIml2UGFyYW1ldGVyU3BlYyI6IjRObVVDcVUyb3JJUEFYQTciLCJtYXRlcmlhbFNldFNlcmlhbCI6MX0%3D&branch=jenkinsworld)
+DevwI' raS jenkinsworld: ![chenmoH Dotlh](https://codebuild.us-east-1.amazonaws.com/badges?uuid=eyJlbmNyeXB0ZWREYXRhIjoiUmYrQzlvK2JVYWloK3N5NFh5WUZNS1duYUtVeFN2eWJLNk9VdU9NdzdDdGtobldPcHBKYjdVQ0YxV0NQLzRZeXhWbkJVTkc2Ymd2TEpJblNYb1BraXFNPSIsIml2UGFyYW1ldGVyU3BlYyI6IjRObVVDcVUyb3JJUEFYQTciLCJtYXRlcmlhbFNldFNlcmlhbCI6MX0%3D&branch=jenkinsworld)
 
-tigera branch: ![Build Status](https://codebuild.us-east-1.amazonaws.com/badges?uuid=eyJlbmNyeXB0ZWREYXRhIjoiUmYrQzlvK2JVYWloK3N5NFh5WUZNS1duYUtVeFN2eWJLNk9VdU9NdzdDdGtobldPcHBKYjdVQ0YxV0NQLzRZeXhWbkJVTkc2Ymd2TEpJblNYb1BraXFNPSIsIml2UGFyYW1ldGVyU3BlYyI6IjRObVVDcVUyb3JJUEFYQTciLCJtYXRlcmlhbFNldFNlcmlhbCI6MX0%3D&branch=tigera)
+DevwI' raS tigera: ![chenmoH Dotlh](https://codebuild.us-east-1.amazonaws.com/badges?uuid=eyJlbmNyeXB0ZWREYXRhIjoiUmYrQzlvK2JVYWloK3N5NFh5WUZNS1duYUtVeFN2eWJLNk9VdU9NdzdDdGtobldPcHBKYjdVQ0YxV0NQLzRZeXhWbkJVTkc2Ymd2TEpJblNYb1BraXFNPSIsIml2UGFyYW1ldGVyU3BlYyI6IjRObVVDcVUyb3JJUEFYQTciLCJtYXRlcmlhbFNldFNlcmlhbCI6MX0%3D&branch=tigera)
 
 # eksworkshop
 
-### Setup:
+### chenmoHmeH mIw:
 
-#### Install Hugo:
-On a mac:
+#### Hugo yIlan:
+mac Daq:
 
 `brew install hugo`
 
-On Linux:
-  - Download from the releases page: https://github.com/gohugoio/hugo/releases/tag/v0.46
-  - Extract and save the executable to `/usr/local/bin`
+Linux Daq:
+  - ngoqDaq yIQorgh: https://github.com/gohugoio/hugo/releases/tag/v0.46
+  - yItlhap 'ej `/usr/local/bin` Daq yIlan
 
-#### Clone this repo:
-From wherever you checkout repos:
-`git clone git@github.com:aws-samples/eks-workshop.git` (or your fork)
+#### ngoq Dochvam yIlon:
+nuqDaq ngoq DaQorgh:
+`git clone git@github.com:aws-samples/eks-workshop.git` (pagh lIwlIj)
 
-#### Clone the theme submodule:
+#### 'ay' tema yIlon:
 `cd eksworkshop`
 
 `git submodule init` ;
 `git submodule update`
 
-#### Install Node.js and npm:
-You can follow instructions from npm website: https://www.npmjs.com/get-npm
+#### Node.js 'ej npm yIlan:
+npm De'wI'Daq mIw yItlha': https://www.npmjs.com/get-npm
 
-#### Install node packages:
+#### node ngoqmey yIlan:
 `npm install`
 
-#### Run Hugo locally:
+#### Hugo yIqet juHDaq:
 `npm run server`
-or
-`npm run drafts` to see stubbed in draft pages.
+pagh
+`npm run drafts` ngoq DaqorghHa' DaleghmeH.
 
-`npm run build` will build your content locally and output to `./public/`
+`npm run build` De'lIj chenmoH 'ej `./public/` Daq lanmoH
 
-`npm run test` will test the built content for bad links
+`npm run test` chenmoHta'bogh De' chov 'ej Qagh rarwI'mey tu'
 
-#### View Hugo locally:
-Visit http://localhost:1313/ to see the site.
+#### Hugo yIlegh juHDaq:
+http://localhost:1313/ yIghoS Doch DaleghmeH.
 
-#### Making Edits:
-As you save edits to a page, the site will live-reload to show your changes.
+#### choH chenmoHmeH:
+Doch DapolDI', vumtaHvIS yInmoH Dochvam choHmey DaleghmeH.
 
-#### Auto Deploy:
-Any commits to master will auto build and deploy in a couple of minutes. You can see the currently
-deployed hash at the bottom of the menu panel.
+#### chenmoH 'ej ngeH:
+master Daq ngoq lanlu'DI', chen 'ej ngehlu' cha' tup ret. menu 'ay' bIngDaq chenmoHta'bogh hash Dalegh.
 
-Any commits to a branch will auto build and deploy in a couple of minutes to a custom route named with the branch name. You can see the currently
-deployed hash at the bottom of the menu panel.
-An example is the "jenkinsworld" branch would be deployed to https://eksworkshop.com/jenkinsworld/
+raS Daq ngoq lanlu'DI', chen 'ej ngehlu' cha' tup ret He pIm Daq, raS pongDaq ponglu'. menu 'ay' bIngDaq chenmoHta'bogh hash Dalegh.
+"jenkinsworld" raS ngehlu' https://eksworkshop.com/jenkinsworld/ Daq
 
-note: shift-reload may be necessary in your browser to reflect the latest changes.
+qIt: choHmey DaleghmeH browser DachoHnISlaH.
 
+Qapla'!
